@@ -1,4 +1,3 @@
-# Agarose Gel
 |  |DNA product | PCR product | Microsats |
 |---|:---:|:---:|:---:|
 |**Gel type**| 1% | 2% | 3% |
@@ -22,7 +21,6 @@
 |---|:---:|:---:|
 |Ladder | 1ul | 1.5ul |
 |Sample| 3ul | 1.5ul |
-
 
 9. Run gel at 100V and 400mA for about 60min (with your samples being up towards the black and running down to red)
     * These values are **completely relative**. Higher voltage means a gel runs faster, but speed isn't always important, as sometimes you need to see a smear (digestions) or a spread of fragments. Whatever you choose, just aim for the samples going ~half or more down the gel to achieve good spread.
