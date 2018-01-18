@@ -1,5 +1,7 @@
 # Ammonium Persulfate solution 10% 10mL
+
 used to make acrylamide gel
+
 | product | FW | M | 10mL |
 |---|---|---|---|
 | Ammonium Persulfate | 71.08 | 10% | 0.1g |
